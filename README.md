@@ -48,15 +48,13 @@ See [Architecture Overview](docs/architecture/overview.md) and the [Architecture
 
 ## Technology
 
-| Area                | Technology            |
-| ------------------- | --------------------- |
-| Application         | Next.js 16, React 19  |
-| Language            | TypeScript 6          |
-| Styling             | Tailwind CSS 4        |
-| Package management  | pnpm 11               |
-| Authentication      | Better Auth           |
-| Local development database | Node.js built-in SQLite |
-| Beta database target | PostgreSQL            |
+- **Application:** Next.js 16 and React 19
+- **Language:** TypeScript 6
+- **Styling:** Tailwind CSS 4
+- **Package management:** pnpm 11
+- **Authentication:** Better Auth
+- **Local development database:** Node.js built-in SQLite
+- **Beta database target:** PostgreSQL
 
 SQLite is currently a local-development adapter for the phone-first development workflow. PostgreSQL migration and production database operations are required before Beta. See [ADR 0005](docs/adr/0005-local-sqlite-production-postgres.md).
 
